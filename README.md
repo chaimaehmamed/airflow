@@ -145,27 +145,12 @@ docker exec tp2b-postgres-weather-1 psql -U weather -d weather -c "SELECT dag_id
 
 ---
 
-## Preuve d'exécution
+Preuve d'éxecution : 
 
-### Interface Airflow — DAG déclenché
+<img width="410" height="398" alt="image2" src="https://github.com/user-attachments/assets/fe284089-4cc4-48e0-893b-b624a7bfc00e" />
+<img width="899" height="386" alt="image3" src="https://github.com/user-attachments/assets/e1e2d0cf-cb50-4207-9e1b-b2c981bfb0b8" />
+<img width="530" height="191" alt="image4" src="https://github.com/user-attachments/assets/aa82ea74-62a9-4c89-9636-b058d1e497b2" />
 
-<img width="1905" height="903" alt="image" src="https://github.com/user-attachments/assets/e302a6b8-b553-4f5b-b5d4-d8a9a087a3f2" />
-<img width="1910" height="980" alt="image" src="https://github.com/user-attachments/assets/0605a367-4185-47af-b1e7-375e1304f3f0" />
-
-
-
-### Interface Airflow — Vue Graph (4 tâches en succès)
-
-<img width="1582" height="735" alt="image" src="https://github.com/user-attachments/assets/44c52ee7-4766-4d05-82ab-5e91f50d2cbe" />
-
-
-<img width="1881" height="973" alt="image" src="https://github.com/user-attachments/assets/69321549-6f41-41c4-8e8d-d831d792c17a" />
-
-
-
-
-
----
 
 ## Résultats réels — 2 exécutions (forecast_days=1 puis forecast_days=7)
 
